@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.5.0</title>
+      <pubDate>Mon, 23 Nov 2026 09:09:47 -0600</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Projects with two-way Reminders, Agents and Channels as Messages-style lists, and a fix for sends that froze and the false "Could not reach Boardroom".]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.5.0/Boardroom-0.5.0.zip"
+                 sparkle:edSignature="4GaojuIgzZabPtkDOfH42eGtPEKCblt8nS9HSNay6shfC4t6cPY8t5gYz3wWg2+njmpY8lqlw8/Xr7Oexrj2CA==" length="86850923" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.4.3</title>
       <pubDate>Thu, 19 Nov 2026 15:17:18 -0600</pubDate>
       <sparkle:version>15</sparkle:version>
