@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.6.0</title>
+      <pubDate>Fri, 27 Nov 2026 20:40:36 -0600</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Sign in with Face ID or your Apple ID on any of your devices, and stay signed in. Signing out on one device no longer signs out the others. The app also reconnects on its own.]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.6.0/Boardroom-0.6.0.zip"
+                 sparkle:edSignature="HNyD1lqQTQhTrL6qyxxotM9wmeYqJi5r2XnlhMWUzU3qc+fhGEDueK61EWbLjEZ5wwgkf/cEmZGR89MJ/6NTDw==" length="89794898" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.5.0</title>
       <pubDate>Mon, 23 Nov 2026 09:09:47 -0600</pubDate>
       <sparkle:version>16</sparkle:version>
