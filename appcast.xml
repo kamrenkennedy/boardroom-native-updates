@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.6.1</title>
+      <pubDate>Sat, 28 Nov 2026 13:21:45 -0600</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Home and Brief pictures now fit every screen, including wide windows and the open fold phone. Your profile photo shows on its own, with no ring. Plus the latest fixes.]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.6.1/Boardroom-0.6.1.zip"
+                 sparkle:edSignature="u9v8sDfbwmIxSyZ2eW0CFbDbdzYxBeecxQifWzWZb9qxOQzaGC3wFotqiGeS+tExfsza/mqZwZmr+9B05SlCBg==" length="91128415" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.6.0</title>
       <pubDate>Fri, 27 Nov 2026 20:40:36 -0600</pubDate>
       <sparkle:version>17</sparkle:version>
