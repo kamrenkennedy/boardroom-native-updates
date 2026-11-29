@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.7.0</title>
+      <pubDate>Sun, 29 Nov 2026 15:29:02 -0600</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Boardroom widgets are here. Add your Brief, Needs you, Channels, Right now, Today's tasks, One project and more to your desktop, and they stay current on their own.]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.7.0/Boardroom-0.7.0.zip"
+                 sparkle:edSignature="YKflfHpdrXwemd5zlVf2Gvfz8wBI4vA12neUz11FLftyFK6upirNKVIStk3yDkL1VmGk+GKw64XuR2afA6QKBA==" length="95243373" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.6.1</title>
       <pubDate>Sat, 28 Nov 2026 13:21:45 -0600</pubDate>
       <sparkle:version>18</sparkle:version>
