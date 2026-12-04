@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.7.1</title>
+      <pubDate>Thu, 03 Dec 2026 19:15:06 -0600</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[A cleaner Brief you can scan by section, the command bar now handles new items, quick messages and search, notifications open the right place on the Mac, and Mac agents pick up setup changes right away instead of every minute.]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.7.1/Boardroom-0.7.1.zip"
+                 sparkle:edSignature="d/ASy6ipvKetFjvgRdWVoFZ0IMnVAKGuEncLURc3mdZLOC2P1vWnSGEjXZVYjO+LH14VarR/9j+pWfrpkAkBCw==" length="97561131" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.7.0</title>
       <pubDate>Sun, 29 Nov 2026 15:29:02 -0600</pubDate>
       <sparkle:version>19</sparkle:version>
