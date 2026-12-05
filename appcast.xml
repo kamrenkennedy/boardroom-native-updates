@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.7.2</title>
+      <pubDate>Fri, 04 Dec 2026 18:22:28 -0600</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Boardroom 0.7.2]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.7.2/Boardroom-0.7.2.zip"
+                 sparkle:edSignature="fyRRbFlYlcTKrg/zBXxSwn1uaPVEOSbA0tYcewDKiAhWojmgbTllPG9ov8tzNqvJB3HJh0fT+YlY463zNt0yAQ==" length="97579163" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.7.1</title>
       <pubDate>Thu, 03 Dec 2026 19:15:06 -0600</pubDate>
       <sparkle:version>20</sparkle:version>
