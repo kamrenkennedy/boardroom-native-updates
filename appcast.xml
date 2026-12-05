@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.7.3</title>
+      <pubDate>Sat, 05 Dec 2026 11:42:48 -0600</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Smart notices are here. Settings has a new Mail and calendar page that shows what Boardroom decided for you, and overnight it now lets through what can't wait. Boardroom also reads less in the background, and the Settings back button on iPhone is fixed.]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.7.3/Boardroom-0.7.3.zip"
+                 sparkle:edSignature="0AthPrIvqERmE/N+7QpOb5HRYMw5AxaebjhybE+jUSLcmfVFckRiFR0zBUpq/13K/Kj7Amn/wtWRUnIWTlaPDg==" length="98109130" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.7.2</title>
       <pubDate>Fri, 04 Dec 2026 18:22:28 -0600</pubDate>
       <sparkle:version>21</sparkle:version>
