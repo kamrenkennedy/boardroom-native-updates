@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.7.7</title>
+      <pubDate>Sun, 06 Dec 2026 17:16:44 -0600</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.7.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Your brief now changes only when something worth knowing happens, and your chief pings you once when it changes your next few hours. Live calls with your chief now work on the Mac, iPad and the open Duo.]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.7.7/Boardroom-0.7.7.zip"
+                 sparkle:edSignature="tDb3eAn3JpgDmONpLh5NDVCgSNdGWJKWQdmyxu8t3pc+4zJY2Tj5Nn5rIXUU84KD2YPVAZwxDl/fJLf1YVbbDw==" length="111940792" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.7.6</title>
       <pubDate>Sun, 06 Dec 2026 11:48:34 -0600</pubDate>
       <sparkle:version>25</sparkle:version>
