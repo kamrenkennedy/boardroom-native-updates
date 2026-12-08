@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "app": "Boardroom",
+  "versions": [
+    {
+      "version": "0.7.10",
+      "build": 29,
+      "date": "2026-12-07",
+      "title": "Crash fix",
+      "summary": "Fixes a crash when opening a project's menu, Details, or a settings switch.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.9",
+      "build": 28,
+      "date": "2026-12-07",
+      "title": "New tasks land in the project they fit",
+      "summary": "Spec and Miss Fiddle now file every new task in the project it fits, or your Inbox. Each morning they bring one card of past-due items with their best guess.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.8",
+      "build": 27,
+      "date": "2026-12-06",
+      "title": "Hide brief items for good",
+      "summary": "Tap Not this on a brief item and choose Always hide, and your chief stops adding things like it. You'll find your rules in Settings › You › Brief rules.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.7",
+      "build": 26,
+      "date": "2026-12-06",
+      "title": "A calmer Brief, and live calls on more screens",
+      "summary": "Your brief now changes only when something worth knowing happens, and your chief pings you once when it changes your next few hours. Live calls with your chief now work on the Mac, iPad and the open Duo.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.6",
+      "build": 25,
+      "date": "2026-12-06",
+      "title": "Live calls on iPhone, and clear merge buttons",
+      "summary": "Agents now follow Boardroom's posting rules: every pull request shows as a button, and nothing is called ready to merge unless it really is. On iPhone, the headphones on the Brief start a live call with your chief, and Settings on the Duo spreads across both pages.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.5",
+      "build": 24,
+      "date": "2026-12-05",
+      "title": "Gmail alerts are back",
+      "summary": "Personal Gmail alerts work again, and they follow your own quiet hours.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.4",
+      "build": 23,
+      "date": "2026-12-05",
+      "title": "Quiet hours for mail and calendar",
+      "summary": "Mail and calendar now follows your own quiet hours. Ask Spec to change these settings for you, and add a Google account from any Mac.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.3",
+      "build": 22,
+      "date": "2026-12-05",
+      "title": "Smart notices",
+      "summary": "Smart notices are here. Settings has a new Mail and calendar page that shows what Boardroom decided for you, and overnight it now lets through what can't wait. Boardroom also reads less in the background, and the Settings back button on iPhone is fixed.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.2",
+      "build": 21,
+      "date": "2026-12-04",
+      "title": "Bug fixes and improvements",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.1",
+      "build": 20,
+      "date": "2026-12-03",
+      "title": "A cleaner Brief and a smarter command bar",
+      "summary": "A cleaner Brief you can scan by section, the command bar now handles new items, quick messages and search, notifications open the right place on the Mac, and Mac agents pick up setup changes right away instead of every minute.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.7.0",
+      "build": 19,
+      "date": "2026-11-29",
+      "title": "Boardroom widgets",
+      "summary": "Boardroom widgets are here. Add your Brief, Needs you, Channels, Right now, Today's tasks, One project and more to your desktop, and they stay current on their own.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.6.1",
+      "build": 18,
+      "date": "2026-11-28",
+      "title": "Pictures that fit every screen",
+      "summary": "Home and Brief pictures now fit every screen, including wide windows and the open fold phone. Your profile photo shows on its own, with no ring. Plus the latest fixes.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.6.0",
+      "build": 17,
+      "date": "2026-11-27",
+      "title": "Sign in with Face ID",
+      "summary": "Sign in with Face ID or your Apple ID on any of your devices, and stay signed in. Signing out on one device no longer signs out the others. The app also reconnects on its own.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.5.0",
+      "build": 16,
+      "date": "2026-11-23",
+      "title": "Projects, Agents and Channels",
+      "summary": "Projects with two-way Reminders, Agents and Channels as Messages-style lists, and a fix for sends that froze and the false \"Could not reach Boardroom\".",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.4.3",
+      "build": 15,
+      "date": "2026-11-19",
+      "title": "Reconnects on its own",
+      "summary": "Boardroom reconnects on its own when it can't reach the server, and shows when it's trying again.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.4.2",
+      "build": 14,
+      "date": "2026-11-19",
+      "title": "Shared agents",
+      "summary": "Shared agents like House Manager now find their instructions and answer properly. You can share one of your agents with someone from its Shared with list. An open app picks up a new agent without a restart. Groundwork for agent faces in notifications.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.4.1",
+      "build": 13,
+      "date": "2026-11-17",
+      "title": "Start a channel from anywhere",
+      "summary": "Anyone can start a channel from the + on Mac, iPhone and iPad. Each channel now has one gear for its name, topic and people.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.4.0",
+      "build": 12,
+      "date": "2026-11-17",
+      "title": "For you",
+      "summary": "For you puts everything that needs you in one list, with Later and Not this. Today on the Brief shows what you picked for the day, with your Reminders in it. Notes to each other show who is waiting on what. Also: a Mac that needs something gets a card on Home, and agents keep running after an update.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.3.2",
+      "build": 11,
+      "date": "2026-11-15",
+      "title": "Bug fixes and improvements",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.3.1",
+      "build": 10,
+      "date": "2026-11-15",
+      "title": "Agent replies that need approval",
+      "summary": "Agent replies that need the other person's approval no longer fail. Mentions light up in the draft.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.3.0",
+      "build": 9,
+      "date": "2026-11-14",
+      "title": "Run your agents from Boardroom",
+      "summary": "Your agents can now run from Boardroom. Turn on Run my agents in Settings, Computers running agents, and this Mac answers your agents' messages. Boardroom checks that Claude Code is ready and gives you one button for anything missing. Set each agent's folder, model and color in Settings. Pick the model and effort under the message box, and watch replies appear as they are written. Also: an outdated Mac updates itself at launch.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.2.5",
+      "build": 6,
+      "date": "2026-11-13",
+      "title": "Typing dots",
+      "summary": "Typing and thinking dots: see when someone is typing, and when an agent is working on your message. Sized to sit on one line with the words.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.2.4",
+      "build": 5,
+      "date": "2026-11-13",
+      "title": "A cleaner Devices list",
+      "summary": "Devices now shows each device once, only your own, with this device first. Sign out reaches the server. Done buttons are neutral. Also: live Mac windows, the keyboard bottom fix and Live Activity fixes.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.2.3",
+      "build": 4,
+      "date": "2026-11-09",
+      "title": "A cleaner Brief header",
+      "summary": "The Brief has a cleaner header and the app's new buttons.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.2.2",
+      "build": 3,
+      "date": "2026-11-09",
+      "title": "Glass sidebar",
+      "summary": "Glass sidebar and background. A brief server hiccup no longer unpairs this Mac.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.2.1",
+      "build": 2,
+      "date": "2026-11-08",
+      "title": "Mac launch fix",
+      "summary": "Fixes Boardroom quitting as soon as it opens on a Mac.",
+      "announce": false,
+      "highlights": []
+    },
+    {
+      "version": "0.2.0",
+      "build": 1,
+      "date": "2026-11-08",
+      "title": "The first Mac build",
+      "summary": "First Boardroom Mac build with automatic updates.",
+      "announce": false,
+      "highlights": []
+    }
+  ]
+}
