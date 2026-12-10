@@ -3,6 +3,19 @@
   "app": "Boardroom",
   "versions": [
     {
+      "version": "0.8.0",
+      "build": 30,
+      "date": "2026-12-09",
+      "title": "Projects, people and what your agents did",
+      "summary": "Projects now have Open, Done and Archived, with your photo, and a task added with no project open goes to your Inbox. Settings › You shows what your agents did and used this week, what they know about you, and a card for each person you meet.",
+      "announce": true,
+      "highlights": [
+        { "title": "Projects, your way", "body": "Open, Done and Archived, with your photo on the Projects page. A task added with no project open waits in your Inbox for your chief to place.", "icon": "folder" },
+        { "title": "What your agents did", "body": "Settings › You shows each agent's work and what it used this week, plus what they know about you, which you can fix or let go.", "icon": "checklist" },
+        { "title": "A card for each person", "body": "See when you last met someone, and before a meeting the Brief shows what to know about who is coming.", "icon": "person.crop.rectangle" }
+      ]
+    },
+    {
       "version": "0.7.10",
       "build": 29,
       "date": "2026-12-07",

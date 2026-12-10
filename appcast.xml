@@ -5,6 +5,24 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.0</title>
+      <pubDate>Wed, 09 Dec 2026 18:42:18 -0600</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Projects, people and what your agents did</h2>
+<p>Projects now have Open, Done and Archived, with your photo, and a task added with no project open goes to your Inbox. Settings › You shows what your agents did and used this week, what they know about you, and a card for each person you meet.</p>
+<ul>
+    <li><strong>Projects, your way</strong> Open, Done and Archived, with your photo on the Projects page. A task added with no project open waits in your Inbox for your chief to place.</li>
+    <li><strong>What your agents did</strong> Settings › You shows each agent's work and what it used this week, plus what they know about you, which you can fix or let go.</li>
+    <li><strong>A card for each person</strong> See when you last met someone, and before a meeting the Brief shows what to know about who is coming.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.0/Boardroom-0.8.0.zip"
+                 sparkle:edSignature="nGZ62izwj4QPnKQLglT9tFQYo2CrLH6vUaoINeL+DGmXbjKjCi2U5H7lQmnitbDfch9gxMv+3ErF0P1ebnH9Dw==" length="117432034" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.7.10</title>
       <pubDate>Mon, 07 Dec 2026 20:51:57 -0600</pubDate>
       <sparkle:version>29</sparkle:version>
