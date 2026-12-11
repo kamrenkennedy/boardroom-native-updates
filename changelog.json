@@ -3,6 +3,15 @@
   "app": "Boardroom",
   "versions": [
     {
+      "version": "0.8.2",
+      "build": 32,
+      "date": "2026-12-11",
+      "title": "Agents stay light",
+      "summary": "Your agents no longer use more and more memory the longer they run. They stay small all day, on every Mac.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "0.8.1",
       "build": 31,
       "date": "2026-12-11",

@@ -5,6 +5,19 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.2</title>
+      <pubDate>Fri, 11 Dec 2026 12:37:01 -0600</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Agents stay light</h2>
+<p>Your agents no longer use more and more memory the longer they run. They stay small all day, on every Mac.</p>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.2/Boardroom-0.8.2.zip"
+                 sparkle:edSignature="HaZFqzVqtWBNiwPQxOVayJR/azcNMjd7JJiVFnhlhh/vokO9sSW+NGRt1oNKYQ1XgFmTjnIzTDITBetJchMaAw==" length="117443570" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.8.1</title>
       <pubDate>Fri, 11 Dec 2026 01:21:28 -0600</pubDate>
       <sparkle:version>31</sparkle:version>
