@@ -5,6 +5,19 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.1</title>
+      <pubDate>Fri, 11 Dec 2026 01:21:28 -0600</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>People cards fill in</h2>
+<p>Your agents now keep a card for each person you meet, and nudge you when mail you sent gets no reply. Project notes sit under the title on iPhone and Duo, and menu rows work with a tap again.</p>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.1/Boardroom-0.8.1.zip"
+                 sparkle:edSignature="yI/Pc3sjYzItzcMRHUbetI/A0ij5wI8UG3yxQ4BkfxE6IHmQyQ/m7RQo37noWB34wYo4G/Ky1MJ/akdSC8ltBA==" length="117447583" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.8.0</title>
       <pubDate>Wed, 09 Dec 2026 18:42:18 -0600</pubDate>
       <sparkle:version>30</sparkle:version>

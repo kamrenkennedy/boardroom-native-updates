@@ -3,6 +3,15 @@
   "app": "Boardroom",
   "versions": [
     {
+      "version": "0.8.1",
+      "build": 31,
+      "date": "2026-12-11",
+      "title": "People cards fill in",
+      "summary": "Your agents now keep a card for each person you meet, and nudge you when mail you sent gets no reply. Project notes sit under the title on iPhone and Duo, and menu rows work with a tap again.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "0.8.0",
       "build": 30,
       "date": "2026-12-09",
