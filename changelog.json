@@ -3,6 +3,15 @@
   "app": "Boardroom",
   "versions": [
     {
+      "version": "0.8.3",
+      "build": 33,
+      "date": "2026-12-13",
+      "title": "Smarter replies, shared by any Mac",
+      "summary": "Your agents ask where to file something shared, check your calendar before suggesting a reply, and offer a pick that rewrites your Gmail draft. Any ready Mac can do the job, and Texts now sets itself up.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "0.8.2",
       "build": 32,
       "date": "2026-12-11",

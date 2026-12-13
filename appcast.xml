@@ -5,6 +5,19 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.3</title>
+      <pubDate>Sun, 13 Dec 2026 12:23:35 -0600</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.8.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Smarter replies, shared by any Mac</h2>
+<p>Your agents ask where to file something shared, check your calendar before suggesting a reply, and offer a pick that rewrites your Gmail draft. Any ready Mac can do the job, and Texts now sets itself up.</p>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.3/Boardroom-0.8.3.zip"
+                 sparkle:edSignature="nIed4TGgb8aIHfSsrM50KLJVAlgUHTFNpzYuxLziXGeUVc5Y0EoPvq7Y13vLNWcp0ifA4fH/jsQnkezgfGsKCA==" length="135806595" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.8.2</title>
       <pubDate>Fri, 11 Dec 2026 12:37:01 -0600</pubDate>
       <sparkle:version>32</sparkle:version>
