@@ -5,6 +5,19 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.4</title>
+      <pubDate>Mon, 14 Dec 2026 10:47:56 -0600</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>0.8.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Reminders, decisions and project suggestions</h2>
+<p>Reminders from folded lists come into their project, and cancelling a task checks off its reminder. Decisions now show in the app, and the Brief suggests projects under Want a hand?</p>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.4/Boardroom-0.8.4.zip"
+                 sparkle:edSignature="C3xZvXtesxuy6lovGD2vftuANYuL3xz27L8Qa1cXj7kIZcgXsKypJSpCGCEZ+jByFgD45Sg5YlRkmDOmjxjhBA==" length="136568953" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.8.3</title>
       <pubDate>Sun, 13 Dec 2026 12:23:35 -0600</pubDate>
       <sparkle:version>33</sparkle:version>
