@@ -3,6 +3,15 @@
   "app": "Boardroom",
   "versions": [
     {
+      "version": "0.8.5",
+      "build": 35,
+      "date": "2026-12-14",
+      "title": "Texts, hand-offs and fewer pings",
+      "summary": "Texts now show in For You with an Open in Messages button, and you can set how much help each source gives. You can turn down what you don't want, set a daily limit, and hand work off to an agent. Brief setup fields now carry through, so every Mac's morning brief is set up properly.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "0.8.4",
       "build": 34,
       "date": "2026-12-13",

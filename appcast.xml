@@ -5,6 +5,19 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.5</title>
+      <pubDate>Mon, 14 Dec 2026 21:02:48 -0600</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.8.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Texts, hand-offs and fewer pings</h2>
+<p>Texts now show in For You with an Open in Messages button, and you can set how much help each source gives. You can turn down what you don't want, set a daily limit, and hand work off to an agent. Brief setup fields now carry through, so every Mac's morning brief is set up properly.</p>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.5/Boardroom-0.8.5.zip"
+                 sparkle:edSignature="IWQVZYrEwsIvJntxIgLLYxqln6fjU1CIvAQ6wj1WT+CX8HpQ5cCKrs8ez6bGjZ8MnJ+aWrMg4eefNMXh6gFFCA==" length="138005893" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.8.4</title>
       <pubDate>Mon, 14 Dec 2026 10:47:56 -0600</pubDate>
       <sparkle:version>34</sparkle:version>
