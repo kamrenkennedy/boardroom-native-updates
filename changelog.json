@@ -3,6 +3,15 @@
   "app": "Boardroom",
   "versions": [
     {
+      "version": "0.8.6",
+      "build": 36,
+      "date": "2026-12-16",
+      "title": "Topics, rhythms and a cleaner For You",
+      "summary": "Topics now open on their own messages instead of looking empty. For You has one heading and opens on the right page, and you can answer task rhythm offers there. Projects show their cycle rounds and task rhythms, repeating Reminders keep their schedule, and Texts shows its download progress.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "0.8.5",
       "build": 35,
       "date": "2026-12-14",

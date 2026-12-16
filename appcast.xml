@@ -5,6 +5,19 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.6</title>
+      <pubDate>Wed, 16 Dec 2026 15:47:46 -0600</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>0.8.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Topics, rhythms and a cleaner For You</h2>
+<p>Topics now open on their own messages instead of looking empty. For You has one heading and opens on the right page, and you can answer task rhythm offers there. Projects show their cycle rounds and task rhythms, repeating Reminders keep their schedule, and Texts shows its download progress.</p>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.6/Boardroom-0.8.6.zip"
+                 sparkle:edSignature="eX6Ows79W3YPWe85DAdKRK5w75XPT+Ssd9DH5CsPwK7ZpFLfdvM27JZ0shLoWiqTlpLiO8DJ3RAaxdTcQkfYBA==" length="138787200" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.8.5</title>
       <pubDate>Mon, 14 Dec 2026 21:02:48 -0600</pubDate>
       <sparkle:version>35</sparkle:version>
