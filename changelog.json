@@ -3,6 +3,15 @@
   "app": "Boardroom",
   "versions": [
     {
+      "version": "0.8.7",
+      "build": 37,
+      "date": "2026-12-18",
+      "title": "Check-ins you can answer",
+      "summary": "Check-ins on For You now have their answers in one row: New date opens a date picker, Help me opens a chat about it, and agents can check off what Boardroom already knows is done, with Undo. Every For You row opens the same brief, talk about a task or project goes to its own conversation, and you can start a scheduled run from Settings.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "0.8.6",
       "build": 36,
       "date": "2026-12-16",

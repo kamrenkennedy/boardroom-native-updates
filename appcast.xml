@@ -5,6 +5,19 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.7</title>
+      <pubDate>Fri, 18 Dec 2026 20:55:50 -0600</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.8.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Check-ins you can answer</h2>
+<p>Check-ins on For You now have their answers in one row: New date opens a date picker, Help me opens a chat about it, and agents can check off what Boardroom already knows is done, with Undo. Every For You row opens the same brief, talk about a task or project goes to its own conversation, and you can start a scheduled run from Settings.</p>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.7/Boardroom-0.8.7.zip"
+                 sparkle:edSignature="hQz93HKEyMEO2hWSnvqKSLN7o9LGJ+JAtp3+d4ZGzISLrbcF/bMrs5mPeiK3X/8uqI216xhdPW6YIZUVt9EYCg==" length="139611116" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.8.6</title>
       <pubDate>Wed, 16 Dec 2026 15:47:46 -0600</pubDate>
       <sparkle:version>36</sparkle:version>
