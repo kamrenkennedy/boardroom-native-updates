@@ -5,6 +5,19 @@
     <link>https://raw.githubusercontent.com/kamrenkennedy/boardroom-native-updates/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Boardroom 0.8.8</title>
+      <pubDate>Thu, 24 Dec 2026 22:22:01 -0600</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.8.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Messages get picked up right away</h2>
+<p>The Mac you're on now answers first, and if it can't, another Mac takes over. You can also plan your day and week, see your plan in the Brief widget, keep birthdays and holidays on track, and manage standing permissions by name.</p>
+]]></description>
+      <enclosure url="https://github.com/kamrenkennedy/boardroom-native-updates/releases/download/v0.8.8/Boardroom-0.8.8.zip"
+                 sparkle:edSignature="dRUcFqgXR28DTHrt+CBp5Llrtfr3G/ZfIG8ktOkY8Ce5PTGiWwC4mfH0cOUF/KYxo/Y4hQii0qhUssd0dYrfCw==" length="141689598" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Boardroom 0.8.7</title>
       <pubDate>Fri, 18 Dec 2026 20:55:50 -0600</pubDate>
       <sparkle:version>37</sparkle:version>

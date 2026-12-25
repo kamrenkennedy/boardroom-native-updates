@@ -3,6 +3,15 @@
   "app": "Boardroom",
   "versions": [
     {
+      "version": "0.8.8",
+      "build": 38,
+      "date": "2026-12-24",
+      "title": "Messages get picked up right away",
+      "summary": "The Mac you're on now answers first, and if it can't, another Mac takes over. You can also plan your day and week, see your plan in the Brief widget, keep birthdays and holidays on track, and manage standing permissions by name.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "0.8.7",
       "build": 37,
       "date": "2026-12-18",
